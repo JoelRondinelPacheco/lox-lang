@@ -1,0 +1,6 @@
+/home/joel/personal/lang/compiler/src/main/java/com/joelrp/lang/AstPrinter.java
+/home/joel/personal/lang/compiler/src/main/java/com/joelrp/lang/Lox.java
+/home/joel/personal/lang/compiler/src/main/java/com/joelrp/lang/Scanner.java
+/home/joel/personal/lang/compiler/src/main/java/com/joelrp/lang/Token.java
+/home/joel/personal/lang/compiler/src/main/java/com/joelrp/lang/TokenType.java
+/home/joel/personal/lang/compiler/src/main/java/com/joelrp/tool/GenerateAst.java
