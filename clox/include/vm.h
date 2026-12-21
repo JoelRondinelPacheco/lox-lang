@@ -26,7 +26,8 @@ typedef struct {
     Value stack[STACK_MAX];
     Value* stackTop;
     Table globals;
-    Table string;
+    Table strings;
+    ObjString* initString;
     ObjUpvalue* openUpvalues;
 
     size_t bytesAllocated;
